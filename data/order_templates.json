@@ -1,0 +1,42 @@
+{
+    "default": {
+        "orderNo": "",
+        "warehouseCode": "SZTEST",
+        "logisticsServiceCode": "XOD",
+        "saleTime": "",
+        "referenceNo": "",
+        "saleChannelCode": "AMAZON",
+        "isRegistered": 1,
+        "isInsured": 0,
+        "insuranceAmount": 0,
+        "isConfirm": 1,
+        "thirdType": "",
+        "thirdWarehouseCode": "",
+        "itemId": "",
+        "transactionId": "",
+        "details": [],
+        "consigneeCountryCode": "GB",
+        "consigneeState": "",
+        "consigneeCity": "TATTI",
+        "consigneeEmail": "test@example.com",
+        "consigneeName": "Test User",
+        "consigneePostcode": "UK1 1",
+        "consigneeStreetOne": "Test Street",
+        "consigneeStreetTwo": "",
+        "consigneeTaxNo": "",
+        "consigneeTel": "13800138000",
+        "companyName": "",
+        "notes": "",
+        "trackNumber": "",
+        "labelUrl": "",
+        "attachmentUrl": ""
+    },
+    "insured": {
+        "isInsured": 1,
+        "insuranceAmount": 100.00
+    },
+    "urgent": {
+        "isConfirm": 0,
+        "notes": "加急处理"
+    }
+}

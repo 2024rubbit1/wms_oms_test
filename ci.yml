@@ -1,0 +1,10 @@
+- name: 运行测试
+  env:
+    TEST_ENV: test
+    OMS_AUTH_TEST: ${{ secrets.OMS_AUTH_TEST }}
+    WMS_USER_TEST: ${{ secrets.WMS_USER_TEST }}
+    WMS_PWD_TEST: ${{ secrets.WMS_PWD_TEST }}
+    OMS_BASE_URL_TEST: ${{ secrets.OMS_BASE_URL_TEST }}
+    WMS_BASE_URL_TEST: ${{ secrets.WMS_BASE_URL_TEST }}
+  run: |
+    pytest tests/
